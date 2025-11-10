@@ -1,0 +1,21 @@
+{
+  "name": "lighthouse-performance-test",
+  "version": "1.0.0",
+  "description": "Simple Lighthouse performance testing with Medallia blocking comparison",
+  "main": "test-performance.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test-performance.js"
+  },
+  "keywords": [
+    "lighthouse",
+    "performance",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "lighthouse": "^12.2.1",
+    "chrome-launcher": "^1.1.2"
+  }
+}
